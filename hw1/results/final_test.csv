@@ -1,0 +1,6 @@
+model,parameters,Recall@10,NDCG@10,users_evaluated
+TimeTargetALS,"tau=365, factors=16",0.057234,0.029542,662
+FM,"factors=8, epochs=6, metadata=True",0.048506,0.026487,662
+EASE,reg=100,0.031219,0.019327,662
+Item-based CF,neighbors=200,0.026687,0.01605,662
+Implicit ALS,"factors=16, reg=0.1",0.032226,0.01561,662

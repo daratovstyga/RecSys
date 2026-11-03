@@ -1,0 +1,8 @@
+numpy>=1.24,<3
+pandas>=2.0,<3
+scipy>=1.11,<2
+matplotlib>=3.7,<4
+requests>=2.28,<3
+torch>=2.2,<3
+ipykernel>=6,<8
+notebook>=7,<9

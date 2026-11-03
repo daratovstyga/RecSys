@@ -1,0 +1,5 @@
+metadata,factors,epochs,Recall@10,NDCG@10,users_evaluated
+True,8,6,0.041809,0.026047,1405
+False,8,6,0.039289,0.023012,1405
+True,16,10,0.042412,0.020663,1405
+False,16,10,0.034615,0.017633,1405
